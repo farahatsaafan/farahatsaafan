@@ -45,5 +45,6 @@
 
 ## 📫 Connect with Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-farahatsaafan.github.io-00f0ff?style=flat&logo=githubpages&logoColor=black)](https://farahatsaafan.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farahat-saafan-239229269)
 [![Email](https://img.shields.io/badge/Email-farahatsafaan%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:farahatsafaan@gmail.com)
